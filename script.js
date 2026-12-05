@@ -31,7 +31,7 @@ const SYMCARE = sym('care');
    ========================================================== */
 /* Fields that belong to each phase, used for the "you didn't check this" nudge */
 const STAGE_FIELDS = {
-  analyze: '#a_goals, #a_now, #a_should, #a_why, #a_causes input, #a_audience, #a_measure, #a_methods input, #a_data, #a_conclusions, #a_recs, #a_rec_train, #a_rec_non, #a_rec_together',
+  analyze: '#a_goals, #a_now, #a_should, #a_why, #a_causes input, #a_audience, #a_look, #a_measure, #a_methods input, #a_data, #a_conclusions, #a_recs, #a_rec_train, #a_rec_non, #a_rec_together',
   design: '#d_aud, #d_obj, #d_form',
   develop: '#vehicles input, #a11y input, #v_chunk',
   implement: '#i_mode, #i_home, #i_stake, #i_time',
@@ -905,6 +905,7 @@ function scrollData() {
       ['Why they are not doing it (the gap)', val('a_why') || NONE],
       ['Causes of the gap', causes.length ? causes.join(', ') : NONE],
       ['Learners', val('a_audience') || NONE],
+      ['Look and feel', val('a_look') || NONE],
       ['What will be measured, and how learners will be assessed', val('a_measure') || NONE],
     ]],
     ['1 · Analyze, Part 2 — Current performance (observations and conclusions)', [
@@ -1063,7 +1064,7 @@ function fireConfetti() {
    Saved progress (browser storage, degrades quietly)
    ========================================================== */
 const SAVE_KEY = 'burrow.v1';
-const TEXT_IDS = ['courseName', 'a_goals', 'a_now', 'a_should', 'a_why', 'a_audience', 'a_measure', 'a_data', 'a_conclusions', 'a_recs', 'a_rec_train', 'a_rec_non', 'a_rec_together',
+const TEXT_IDS = ['courseName', 'a_goals', 'a_now', 'a_should', 'a_why', 'a_audience', 'a_look', 'a_measure', 'a_data', 'a_conclusions', 'a_recs', 'a_rec_train', 'a_rec_non', 'a_rec_together',
   'd_aud', 'd_sub', 'd_obj', 'd_form', 'v_chunk', 'i_mode', 'i_home', 'i_stake', 'i_time',
   'e_sum', 'e_track', 'e_level', 'e_data', 'im_next'];
 

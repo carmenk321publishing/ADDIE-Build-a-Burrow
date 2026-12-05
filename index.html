@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lato:ital,wght@0,400;0,700;0,900;1,400;1,700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="style.css?v=7" />
+<link rel="stylesheet" href="style.css?v=8" />
 </head>
 <body>
 
@@ -152,21 +152,25 @@
         <textarea id="a_goals" rows="3" placeholder="Cut screen-share support tickets from new teachers by 50% within two months of onboarding."></textarea>
       </div>
 
-      <div class="field">
-        <label for="a_now">What are the learners doing right now?</label>
-        <textarea id="a_now" rows="3" placeholder="New teachers share their whole desktop during class, which exposes personal tabs and slows the lesson."></textarea>
-      </div>
+      <fieldset class="field-group">
+        <legend class="field-group__title">What behaviors does the client want to change?</legend>
+        <p class="hint">Describe the behavior now, the behavior you want instead, and what stands between the two.</p>
+        <div class="field">
+          <label for="a_now">What are the learners doing right now?</label>
+          <textarea id="a_now" rows="3" placeholder="New teachers share their whole desktop during class, which exposes personal tabs and slows the lesson."></textarea>
+        </div>
 
-      <div class="field">
-        <label for="a_should">What should the learners be doing?</label>
-        <textarea id="a_should" rows="3" placeholder="Share a single window, so only the lesson material is visible."></textarea>
-      </div>
+        <div class="field">
+          <label for="a_should">What should the learners be doing?</label>
+          <textarea id="a_should" rows="3" placeholder="Share a single window, so only the lesson material is visible."></textarea>
+        </div>
 
-      <div class="field">
-        <label for="a_why">Why aren't the learners doing this?</label>
-        <p class="hint">This is your gap: the distance between what learners do now and what they should be doing.</p>
-        <textarea id="a_why" rows="3" placeholder="Nobody shows them the window-only option during onboarding, and the help article shows an old menu."></textarea>
-      </div>
+        <div class="field">
+          <label for="a_why">Why aren't the learners doing this?</label>
+          <p class="hint">This is your gap: the distance between what learners do now and what they should be doing.</p>
+          <textarea id="a_why" rows="3" placeholder="Nobody shows them the window-only option during onboarding, and the help article shows an old menu."></textarea>
+        </div>
+      </fieldset>
 
       <h4 class="sub">What is causing the gap? Tick all that apply.</h4>
       <div class="checkgrid checkgrid--rich" id="a_causes">
@@ -181,6 +185,12 @@
       <div class="field">
         <label for="a_audience">Who are the learners? Be specific.</label>
         <textarea id="a_audience" rows="3" placeholder="About 40 new independent-contractor teachers per month, comfortable with tech, working across time zones, with roughly 20 minutes to spare."></textarea>
+      </div>
+
+      <div class="field">
+        <label for="a_look">What's the look and feel of the course or training going to be like?</label>
+        <p class="hint">Think about tone, visual style, pace and format. Consider any brand guidelines the client already has.</p>
+        <textarea id="a_look" rows="3" placeholder="Friendly and calm, using the client's brand colors. Short, screen-recorded demos with captions, and no long blocks of text."></textarea>
       </div>
 
       <div class="field">
@@ -796,7 +806,7 @@ Apply window-only sharing in under 30 seconds without exposing other tabs."></te
 
 <div class="toast" id="toast" hidden></div>
 
-<script src="script.js?v=7"></script>
+<script src="script.js?v=8"></script>
 <script data-pplx-inline-edit>
 (function () {
   if (window === window.top) return;

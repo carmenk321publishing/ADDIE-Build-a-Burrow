@@ -910,3 +910,16 @@ div.process-line .tick-list li { white-space: normal; }
 /* Phase cards: keep badge and title top-aligned even when a description wraps */
 .phase-card { display: flex; flex-direction: column; justify-content: flex-start; align-items: stretch; }
 .phase-card .pc-num { align-self: flex-start; }
+
+/* ---------- Grouped fields ---------- */
+.field-group {
+  border: 1.6px solid var(--divider); border-radius: var(--radius);
+  background: var(--surface); padding: var(--space-5) var(--space-5) var(--space-2);
+  margin: 0 0 var(--space-6);
+}
+.field-group__title {
+  font-family: var(--font-display); font-weight: 600; font-size: var(--text-base);
+  color: var(--primary); padding: 0 var(--space-2); margin-left: calc(-1 * var(--space-2));
+}
+.field-group > .hint { margin-top: 0; margin-bottom: var(--space-4); }
+.field-group .field:last-child { margin-bottom: var(--space-4); }
