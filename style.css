@@ -923,3 +923,12 @@ div.process-line .tick-list li { white-space: normal; }
 }
 .field-group > .hint { margin-top: 0; margin-bottom: var(--space-4); }
 .field-group .field:last-child { margin-bottom: var(--space-4); }
+
+/* ---------- Review reminder under a field ---------- */
+.sample-check {
+  display: flex; gap: var(--space-2); align-items: flex-start;
+  margin: var(--space-3) 0 0; padding: var(--space-3) var(--space-4);
+  background: var(--support-soft); border-left: 3px solid var(--support);
+  border-radius: var(--radius-sm); font-size: var(--text-sm); color: var(--text);
+}
+.sample-check .sym { color: var(--support); width: 1rem; height: 1rem; flex-shrink: 0; margin-top: .15em; }
